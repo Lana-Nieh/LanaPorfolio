@@ -11,7 +11,10 @@ export default () => {
             {/* Web Application */}
             <div id="soundmemo" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <div className="flex w-116.5 h-79.5 bg-[#E5E5E5] ">这是一张图片</div>
+                    <img className="flex w-116.5 h-79.5 object-contain  "
+                    src="/media/photo/WebApp/Main.png"
+                    alt="SoundMemo preview"
+                    /> 
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">SoundMemo</div>
@@ -23,7 +26,10 @@ export default () => {
             {/* Game */}
             <div id="Memoria" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <div className="flex w-116.5 h-79.5 bg-[#E5E5E5] ">这是一张图片</div>
+                    <img className="flex w-116.5 h-79.5 object-contain "
+                    src="/media/photo/Game/Main.png"
+                    alt="Memoria Preview"
+                    />
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Memoria</div>
@@ -36,7 +42,11 @@ export default () => {
             {/* 3D modeling*/}
             <div id="Venzer" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <div className="flex w-116.5 h-79.5 bg-[#E5E5E5] ">这是一张图片</div>
+                    <img 
+                    className="w-116.5 h-79.5 object-contain  "
+                    src="/media/photo/3DModeling/Main.png"
+                    alt="Venzer Preview"
+                    />
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">venzer</div>
@@ -49,7 +59,10 @@ export default () => {
             {/* 2D Animation*/}
             <div id="Black Bird" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <div className="flex w-116.5 h-79.5 bg-[#E5E5E5] ">这是一张图片</div>
+                    <img className="w-116.5 h-79.5 object-contain  "
+                    src="/media/photo/2DAnimation/Main.png"
+                    alt="BlackBird Preview"
+                    />
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Black Bird</div>
@@ -61,7 +74,10 @@ export default () => {
             {/* Short Film*/}
             <div id="Linear" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <div className="flex w-116.5 h-79.5 bg-[#E5E5E5] ">这是一张图片</div>
+                    <img className="w-116.5 h-79.5 object-contain  "
+                    src="/media/photo/Linear/Main.JPG"
+                    alt="Linear Preview"
+                    />
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Linear</div>
