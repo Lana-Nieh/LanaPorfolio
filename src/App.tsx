@@ -31,7 +31,7 @@ export default function App() {
       }}
     >
       <AppSidebar />
-      <main>
+      <main className="flex-1">
         {!isHomePage && isMobile && <SidebarTrigger />}
         <Switch>
           <Route path="/" component={HomePage} />

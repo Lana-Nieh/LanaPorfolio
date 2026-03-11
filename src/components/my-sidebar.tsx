@@ -2,10 +2,7 @@ import {
     Sidebar,
     SidebarContent,
     SidebarFooter,
-    SidebarGroup,
     SidebarHeader,
-    SidebarGroupLabel,
-    SidebarGroupContent,
     SidebarMenuItem,
     SidebarMenuButton,
 
@@ -44,7 +41,16 @@ export function AppSidebar() {
     return (
         <Sidebar className="flex flex-col p-8 border-r-1 border-white">
             <SidebarHeader className="w-46.5 h-32.5 border-b-1 border-[#E5E5E5]" >
-                <div className="flex items-start justify-start w-8 h-8 bg-gray-300 -mx-2 -mt-2"></div>
+                <div className="-mx-2 -mt-2 text-[#1E1E1E] leading-none select-none">
+                    <span
+                        className="text-3xl font-medium"
+                        style={{
+                            fontFamily: "'STKaiti', 'Kaiti SC', 'Songti SC', 'STSong', serif",
+                        }}
+                    >
+                        岚
+                    </span>
+                </div>
             </SidebarHeader>
             <SidebarContent className="flex py-8">
                 {/* <SidebarGroup /><SidebarGroup /> */}

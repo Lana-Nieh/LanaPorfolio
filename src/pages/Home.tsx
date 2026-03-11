@@ -4,11 +4,12 @@ export default () => {
     //主页，填满
     return <div className="flex flex-col w-full ">
         {/* 分成四个模块：首页、Selected Works大标题、works简介、联系方式 */}
-        <div>
+        <div className="flex h-screen">
             
-            <div className="grid content-center felx justify-center text-7xl w-full h-145  text-[#1E1E1E] font-semibold tracking-widest">P O R F O L I O</div>
+            <div className="grid content-center felx justify-center text-7xl w-full text-[#1E1E1E] font-semibold tracking-widest">P O R F O L I O</div>
         </div>
-        <div className="flex w-full h-50 bg-[#FCFBF8] text-6xl pl-8 items-center tracking-normal">SELECTED WORKS</div>
+        <div className="flex w-full h-50 bg-[#FCFBF8] text-5xl pl-8 items-center tracking-widest">SELECTED WORKS</div>
+
 
         {/* works简介部分 ，这里先用同一种布局，等后期再更改*/}
         <div className="flex flex-col gap-y-5 pb-10">
@@ -22,13 +23,15 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">icon</div>
+                        <div className="justify-self-end-safe ml-auto">2025</div>
                         <div className="text-3xl ml-auto">SoundMemo</div>
                         <div className="font-semibold ml-auto">Individual Developer</div>
                         <div className="text-justify ">SoundMemo is a community project focused on "Sound and Memory." Beyond just information, I see sound as a living record of time, space, and people.</div>
                     </div>
                 </div>
             </div>
+            
+            
             {/* Game */}
             <div id="Memoria" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
@@ -40,7 +43,7 @@ export default () => {
                     </Link>
 
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">icon</div>
+                        <div className="justify-self-end-safe ml-auto">2022</div>
                         <div className="text-3xl ml-auto">Memoria</div>
                         <div className="font-semibold ml-auto">Individual Developer</div>
                         <div className="text-justify ">MEMORIA is an independent Final Year Project featuring a first-person 3D immersive puzzle game focused on balancing narrative depth with interactive gameplay.
@@ -48,6 +51,8 @@ export default () => {
                     </div>
                 </div>
             </div>
+
+
             {/* 3D modeling*/}
             <div id="Venzer" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
@@ -59,7 +64,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">icon</div>
+                        <div className="justify-self-end-safe ml-auto">2021</div>
                         <div className="text-3xl ml-auto">venzer</div>
                         <div className="font-semibold ml-auto">3D Modeler</div>
                         <div className="text-justify ">Venzer is a 3D Model of a fantasy medieval town.
@@ -77,7 +82,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">icon</div>
+                        <div className="justify-self-end-safe ml-auto">2021</div>
                         <div className="text-3xl ml-auto">Black Bird</div>
                         <div className="font-semibold ml-auto">Frame-by-frame animation Painter</div>
                         <div className="text-justify ">This is a stream-of-consciousness animation with no linear plot, composed of symbolic elements including a blackbird, a girl, a man, a butterfly, and a spider. It conveys a sense of desperation, suggesting that oppression does not always lead to resistance.</div>
@@ -94,7 +99,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">icon</div>
+                        <div className="justify-self-end-safe ml-auto">2021</div>
                         <div className="text-3xl ml-auto">Linear</div>
                         <div className="font-semibold ml-auto">Director/ Producer/ Photographer</div>
                         <div className="text-justify ">Distorted, looped, and redefined. This short film deconstructs the conventional timeline to explore a singular question: Is time a straight line, or a complex web of overlapping moments? Through an experimental lens, the film strips away the clock to reveal the fluid reality beneath.</div>
