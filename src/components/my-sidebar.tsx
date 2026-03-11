@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/sidebar"
 
 const items = [
+    
     {
         title: "Web Application",
         url: "/#soundmemo",
@@ -48,6 +49,7 @@ export function AppSidebar() {
             <SidebarContent className="flex py-8">
                 {/* <SidebarGroup /><SidebarGroup /> */}
                 {/* <div>Web Development</div>
+                <div>Home</div>
                 <div>Game</div>
                 <div>3D Modeling</div>
                 <div>2D Animation</div>

@@ -1,20 +1,26 @@
+import { Link } from "wouter";
+
 export default () => {
     //主页，填满
     return <div className="flex flex-col w-full ">
         {/* 分成四个模块：首页、Selected Works大标题、works简介、联系方式 */}
-        <div className="grid content-center felx justify-center text-7xl w-full h-145 bg-[#E5E5E5] text-white ">P O R F O L I O</div>
-
+        <div>
+            
+            <div className="grid content-center felx justify-center text-7xl w-full h-145  text-[#1E1E1E] font-semibold tracking-widest">P O R F O L I O</div>
+        </div>
         <div className="flex w-full h-50 bg-[#FCFBF8] text-6xl pl-8 items-center tracking-normal">SELECTED WORKS</div>
-        
+
         {/* works简介部分 ，这里先用同一种布局，等后期再更改*/}
         <div className="flex flex-col gap-y-5 pb-10">
             {/* Web Application */}
             <div id="soundmemo" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <img className="flex w-116.5 h-79.5 object-contain  "
-                    src="/media/photo/WebApp/Main.png"
-                    alt="SoundMemo preview"
-                    /> 
+                    <Link href="/soundmemo">
+                        <img className="flex w-116.5 h-79.5 object-contain cursor-pointer"
+                            src="/media/photo/WebApp/Main.png"
+                            alt="SoundMemo preview"
+                        />
+                    </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">SoundMemo</div>
@@ -26,43 +32,50 @@ export default () => {
             {/* Game */}
             <div id="Memoria" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <img className="flex w-116.5 h-79.5 object-contain "
-                    src="/media/photo/Game/Main.png"
-                    alt="Memoria Preview"
-                    />
+                    <Link href="/memoria">
+                        <img className="flex w-116.5 h-79.5 object-contain "
+                            src="/media/photo/Game/Main.png"
+                            alt="Memoria Preview"
+                        />
+                    </Link>
+
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Memoria</div>
                         <div className="font-semibold ml-auto">Individual Developer</div>
                         <div className="text-justify ">MEMORIA is an independent Final Year Project featuring a first-person 3D immersive puzzle game focused on balancing narrative depth with interactive gameplay.
-                        It was developed with C# in Unity.</div>
+                            It was developed with C# in Unity.</div>
                     </div>
                 </div>
             </div>
             {/* 3D modeling*/}
             <div id="Venzer" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <img 
-                    className="w-116.5 h-79.5 object-contain  "
-                    src="/media/photo/3DModeling/Main.png"
-                    alt="Venzer Preview"
-                    />
+                    <Link href="/venzer">
+                        <img
+                            className="w-116.5 h-79.5 object-contain  "
+                            src="/media/photo/3DModeling/Main.png"
+                            alt="Venzer Preview"
+                        />
+                    </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">venzer</div>
                         <div className="font-semibold ml-auto">3D Modeler</div>
                         <div className="text-justify ">Venzer is a 3D Model of a fantasy medieval town.
-                        Supernatural creatures like vampires and witches live here.</div>
+                            Supernatural creatures like vampires and witches live here.</div>
                     </div>
                 </div>
             </div>
             {/* 2D Animation*/}
             <div id="Black Bird" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <img className="w-116.5 h-79.5 object-contain  "
-                    src="/media/photo/2DAnimation/Main.png"
-                    alt="BlackBird Preview"
-                    />
+                    <Link href="/blackbird">
+                        <img className="w-116.5 h-79.5 object-contain  "
+                            src="/media/photo/2DAnimation/Main.png"
+                            alt="BlackBird Preview"
+                        />
+                    </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Black Bird</div>
@@ -74,16 +87,18 @@ export default () => {
             {/* Short Film*/}
             <div id="Linear" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
-                    <img className="w-116.5 h-79.5 object-contain  "
-                    src="/media/photo/Linear/Main.JPG"
-                    alt="Linear Preview"
-                    />
+                    <Link href="/linear">
+                        <img className="w-116.5 h-79.5 object-contain  "
+                            src="/media/photo/Linear/Main.JPG"
+                            alt="Linear Preview"
+                        />
+                    </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
                         <div className="justify-self-end-safe ml-auto">icon</div>
                         <div className="text-3xl ml-auto">Linear</div>
                         <div className="font-semibold ml-auto">Director/ Producer/ Photographer</div>
-                            <div className="text-justify ">Distorted, looped, and redefined. This short film deconstructs the conventional timeline to explore a singular question: Is time a straight line, or a complex web of overlapping moments? Through an experimental lens, the film strips away the clock to reveal the fluid reality beneath.</div>
-                        </div>
+                        <div className="text-justify ">Distorted, looped, and redefined. This short film deconstructs the conventional timeline to explore a singular question: Is time a straight line, or a complex web of overlapping moments? Through an experimental lens, the film strips away the clock to reveal the fluid reality beneath.</div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -92,7 +107,7 @@ export default () => {
             <button className="flex  h-35 w-35 bg-black text-white text-2xl rounded-full transition-transform duration-500 hover:rotate-45">
                 <div className="flex flex-col items-center justify-center w-35">
                     <span>Thanks!</span>
-                    
+
                 </div>
             </button>
         </div>
