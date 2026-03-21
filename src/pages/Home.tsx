@@ -6,7 +6,15 @@ export default () => {
     return <div className="flex flex-col w-full ">
         {/* 分成四个模块：首页、Selected Works大标题、works简介、联系方式 */}
         <div className="relative flex h-screen">
-            <div className="grid content-center felx justify-center text-7xl w-full text-white font-semibold tracking-widest z-20">P O R F O L I O</div>
+            
+              <div className="flex w-full items-center justify-center text-white z-20">
+                  <div className="flex w-fit flex-col items-end">
+                      <div className="text-7xl font-semibold tracking-widest">P O R F O L I O</div>
+                      <div className="mt-6 pr-2.5 text-2xl font-medium tracking-wide">NIE LAN</div>
+                      <div className="mt-2 pr-2.5 text-xl font-normal tracking-wide">Digital Media Developer</div>
+                  </div>
+              </div>
+           
             <FogParticles />
         </div>
         <div className="flex w-full h-50 bg-[#FCFBF8] text-5xl pl-8 items-center tracking-widest">SELECTED WORKS</div>
