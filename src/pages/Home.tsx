@@ -9,15 +9,15 @@ export default () => {
             
               <div className="flex w-full items-center justify-center text-white z-20">
                   <div className="flex w-fit flex-col items-end">
-                      <div className="text-7xl font-semibold tracking-widest">P O R F O L I O</div>
-                      <div className="mt-6 pr-2.5 text-2xl font-medium tracking-wide">NIE LAN</div>
-                      <div className="mt-2 pr-2.5 text-xl font-normal tracking-wide">Digital Media Developer</div>
+                      <div className="text-7xl font-semibold tracking-widest [font-family:'Sora',sans-serif]">P O R T F O L I O</div>
+                      <div className="mt-6 pr-2 text-2xl font-medium tracking-wide">NIE LAN</div>
+                      <div className="mt-2 pr-2 text-xl font-normal tracking-wide">Digital Media Developer</div>
                   </div>
               </div>
            
             <FogParticles />
         </div>
-        <div className="flex w-full h-50 bg-[#FCFBF8] text-5xl pl-8 items-center tracking-widest">SELECTED WORKS</div>
+        <div className="flex w-full h-50 bg-[#FCFBF8] text-5xl pl-8 items-center tracking-widest [font-family:'Sora',sans-serif]">SELECTED WORKS</div>
 
 
         {/* works简介部分 ，这里先用同一种布局，等后期再更改*/}
@@ -117,7 +117,7 @@ export default () => {
             </div>
         </div>
         {/* Contact Me */}
-        <div className="flex border-t-1 border-[#E5E5E5] h-60 w-full justify-end items-center bg-[#FCFBF8] pr-8">
+        <div className="flex border-t-1 border-[#E5E5E5] h-80 w-full justify-end items-center bg-[#FCFBF8] pr-8">
             <button className="flex  h-35 w-35 bg-black text-white text-2xl rounded-full transition-transform duration-500 hover:rotate-45">
                 <div className="flex flex-col items-center justify-center w-35">
                     <span>Thanks!</span>
