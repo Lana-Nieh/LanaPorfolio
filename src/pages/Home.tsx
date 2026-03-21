@@ -1,12 +1,13 @@
 import { Link } from "wouter";
+import { FogParticles } from "../components/FogParticles";
 
 export default () => {
     //主页，填满
     return <div className="flex flex-col w-full ">
         {/* 分成四个模块：首页、Selected Works大标题、works简介、联系方式 */}
-        <div className="flex h-screen">
-            
-            <div className="grid content-center felx justify-center text-7xl w-full text-[#1E1E1E] font-semibold tracking-widest">P O R F O L I O</div>
+        <div className="relative flex h-screen">
+            <div className="grid content-center felx justify-center text-7xl w-full text-white font-semibold tracking-widest z-20">P O R F O L I O</div>
+            <FogParticles />
         </div>
         <div className="flex w-full h-50 bg-[#FCFBF8] text-5xl pl-8 items-center tracking-widest">SELECTED WORKS</div>
 
