@@ -23,7 +23,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">2025</div>
+                        <div className="justify-self-end-safe ml-auto text-[#8B8B8B]">2025</div>
                         <div className="text-3xl ml-auto">SoundMemo</div>
                         <div className="font-semibold ml-auto">Individual Developer</div>
                         <div className="text-justify ">SoundMemo is a community project focused on "Sound and Memory." Beyond just information, I see sound as a living record of time, space, and people.</div>
@@ -43,7 +43,7 @@ export default () => {
                     </Link>
 
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">2022</div>
+                        <div className="justify-self-end-safe ml-auto text-[#8B8B8B]">2022</div>
                         <div className="text-3xl ml-auto">Memoria</div>
                         <div className="font-semibold ml-auto">Individual Developer</div>
                         <div className="text-justify ">MEMORIA is an independent Final Year Project featuring a first-person 3D immersive puzzle game focused on balancing narrative depth with interactive gameplay.
@@ -64,7 +64,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">2021</div>
+                        <div className="justify-self-end-safe ml-auto text-[#8B8B8B]">2021</div>
                         <div className="text-3xl ml-auto">venzer</div>
                         <div className="font-semibold ml-auto">3D Modeler</div>
                         <div className="text-justify ">Venzer is a 3D Model of a fantasy medieval town.
@@ -76,13 +76,13 @@ export default () => {
             <div id="Black Bird" className="flex felx-col w-full">
                 <div className="flex flex-row justify-center px-8 py-11 w-full gap-8">
                     <Link href="/blackbird">
-                        <img className="w-116.5 h-79.5 object-contain  "
+                        <img className="w-116.5 h-79.5 object-contain"
                             src="/media/photo/2DAnimation/Main.png"
                             alt="BlackBird Preview"
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">2021</div>
+                        <div className="justify-self-end-safe ml-auto text-[#8B8B8B]">2021</div>
                         <div className="text-3xl ml-auto">Black Bird</div>
                         <div className="font-semibold ml-auto">Frame-by-frame animation Painter</div>
                         <div className="text-justify ">This is a stream-of-consciousness animation with no linear plot, composed of symbolic elements including a blackbird, a girl, a man, a butterfly, and a spider. It conveys a sense of desperation, suggesting that oppression does not always lead to resistance.</div>
@@ -99,7 +99,7 @@ export default () => {
                         />
                     </Link>
                     <div className="flex flex-col w-116.5 gap-y-8">
-                        <div className="justify-self-end-safe ml-auto">2021</div>
+                        <div className="justify-self-end-safe ml-auto text-[#8B8B8B]">2021</div>
                         <div className="text-3xl ml-auto">Linear</div>
                         <div className="font-semibold ml-auto">Director/ Producer/ Photographer</div>
                         <div className="text-justify ">Distorted, looped, and redefined. This short film deconstructs the conventional timeline to explore a singular question: Is time a straight line, or a complex web of overlapping moments? Through an experimental lens, the film strips away the clock to reveal the fluid reality beneath.</div>

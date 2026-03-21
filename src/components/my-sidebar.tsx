@@ -39,7 +39,7 @@ const items = [
 
 export function AppSidebar() {
     return (
-        <Sidebar className="flex flex-col p-8 border-r-1 border-white">
+        <Sidebar className="flex flex-col p-8 border-r-1 border-[#E5E5E5]">
             <SidebarHeader className="w-46.5 h-32.5 border-b-1 border-[#E5E5E5]" >
                 <div className="-mx-2 -mt-2 text-[#1E1E1E] leading-none select-none">
                     <span
