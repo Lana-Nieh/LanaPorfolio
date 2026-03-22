@@ -71,7 +71,9 @@ export function AppSidebar() {
                 </SidebarMenuItem>
               ))}
             </SidebarContent>
-            <SidebarFooter />
+            <SidebarFooter className="pt-4 text-xs text-[#8B8B8B]">
+                <p>nielan2000@outlook.com</p>
+            </SidebarFooter>
         </Sidebar>
     )
 }
