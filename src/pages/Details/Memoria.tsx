@@ -2,6 +2,7 @@ import { useLocation } from "wouter";
 
 export default function Memoria() {
     const [, setLocation] = useLocation();
+    const youtubeEmbedUrl = "https://www.youtube.com/embed/syiWaoMXyKo";
 
     const handleBack = (e: React.MouseEvent) => {
         e.preventDefault();
@@ -15,8 +16,14 @@ export default function Memoria() {
     return (
         <div className="flex min-h-screen w-full items-center justify-center px-4">
             <button onClick={handleBack} className="fixed top-6 right-8 z-50 text-sm underline underline-offset-4 cursor-pointer bg-transparent border-none">Back</button>
-            <video controls className="w-full max-w-4xl rounded-4xl"
-            src="/media/video/Memoria.mp4" />
+            <iframe
+                className="aspect-video w-full max-w-4xl rounded-4xl"
+                src={youtubeEmbedUrl}
+                title="Memoria YouTube player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+            />
         </div>
     );
 }
